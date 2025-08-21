@@ -1,0 +1,510 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* ========Header========= */
+body {
+    margin: 0;
+    padding-top: 80px;
+}
+
+header {
+    display: flex;
+    background-color: white;
+    width: 100%;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    /* keeps it above other content */
+}
+
+header.scrolled {
+    background-color: white;
+}
+
+.navbar i.fas.fa-bars {
+    font-size: 30px;
+}
+
+ul {
+    display: none;
+}
+
+#logo img {
+    width: 35%;
+
+}
+#cta-button-header{
+    display: none;
+}
+
+#cta-button-hero {
+    position: absolute;
+    margin-top: 25px;
+    right: 30%;
+}
+
+#cta-button-hero button,
+#cta-button-header button {
+    background-color: rgb(42, 1, 1);
+    color: white;
+    padding: 15px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    border: 1px solid;
+}
+#cta-button-hero button:hover
+#cta-button-header button:hover {
+    background-color: white;
+    color: black;
+}
+.shopping i {
+    font-size: 30px;
+    /* adjust icon size */
+    cursor: pointer;
+}
+
+/* =====Hero Section=========*/
+#herosection {
+    background-image: url("https://static.wixstatic.com/media/8c459b_aa5659b5eac147c995668664d62b47d8~mv2.png/v1/fill/w_1901,h_978,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/8c459b_aa5659b5eac147c995668664d62b47d8~mv2.png");
+    height: 300px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+h1 {
+    text-align: center;
+    /* margin-top: 0 10px; */
+    font-size: 40px;
+    font-weight: 100;
+    padding-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#title2 p {
+    position: absolute;
+    text-align: center;
+    bottom: 10%;
+    left: 10%;
+    padding: 10px;
+    font-size: 20px;
+}
+
+/* ========Sections========= */
+#Luciano-Pavarotti {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 90px;
+}
+
+.img1 img {
+    width: 100%;
+    height: 40%;
+}
+
+#Luciano-Pavarotti,
+#Our-ingredients {
+    background-color: rgba(235, 208, 235, 0.655);
+}
+
+.content1 h2,
+.content3 h2,
+.content2 h2 {
+    text-align: center;
+    margin-top: 10px 0;
+}
+
+.content1 p,
+.content3 p,
+.content2 p {
+    line-height: 30px;
+    text-align: center;
+    max-width: 600px;
+    /* keeps the lines from being too wide */
+    margin-top: 10px;
+    /* centers the block itself */
+    font-size: 18px;
+}
+
+.img3 img {
+    width: 100%;
+}
+
+.img2 {
+    display: none;
+}
+
+#About-Us,
+#Team,
+#ftr1 {
+    background-color: rgba(250, 235, 208, 0.662);
+    padding: 20px;
+}
+
+#Meet-The-Team h2 {
+    text-align: center;
+    margin-top: 50px 0;
+    font-size: 35px;
+}
+
+#membrs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.team-Member {
+    display: flex;
+    align-items: center;
+    /* Vertically center image and text */
+    gap: 20px;
+    /* Space between image and text */
+}
+
+.team-Member img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    margin-left: 10px;
+    margin-top: 50px;
+    /* border: 3px solid; */
+}
+
+.text-info p {
+    margin: 0;
+    /* Remove default margins */
+    font-size: 20px;
+    /* text-align: center; */
+}
+
+/* =======Footer========= */
+#ftr1 h2 {
+    text-align: center;
+    margin-top: 20px 0;
+    font-size: 40px;
+}
+
+#ftr1 p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#ftr2 {
+    display: flex;
+    flex-direction: column;
+    /* stack p and a tags vertically */
+    align-items: center;
+    /* center horizontally */
+    text-align: center;
+    /* center text inside */
+    padding: 40px;
+}
+
+#ftr2 a {
+    margin: 5px 0;
+    /* space between links */
+    text-decoration: none;
+    color: blue;
+    text-decoration: underline;
+}
+
+/* =========Tablet view============ */
+@media only screen and (min-width:768px) {
+    #navbar-item{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+    }
+    .navbar i.fas.fa-bars {
+        display: none; 
+    }
+    .navbar nav ul {
+        display: flex;
+        gap: 20px;
+    }
+    
+    .navbar nav ul li {
+        margin: 0;
+        list-style: none;
+    }
+
+    .navbar nav ul li a {
+        text-decoration: none;
+        color: black;
+        font-size: 20px;
+    }
+
+    .shopping i {
+        font-size: 30px;
+    }
+    #cta-button-hero {
+    right: 40%;
+}
+    #herosection {
+        background-image: url("https://static.wixstatic.com/media/8c459b_aa5659b5eac147c995668664d62b47d8~mv2.png/v1/fill/w_1901,h_978,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/8c459b_aa5659b5eac147c995668664d62b47d8~mv2.png");
+        height: 750px;
+        /* adjust for tablet */
+        position: relative;
+    }
+
+    #title h1 {
+        position: absolute;
+        margin-top: 10%;
+        left: 40%;
+        font-size: 75px;
+        /* adjust for tablet */
+        text-align: center;
+
+    }
+
+    #title2 p {
+        position: absolute;
+        text-align: center;
+        font-size: 45px;
+    }
+
+    .content1 h2,
+    .content3 h2,
+    .content2 h2 {
+        font-size: 40px;
+        /* Adjust for tablet readability */
+        margin-bottom: 15px;
+    }
+
+    .content1 p,
+    .content3 p,
+    .content2 p {
+        font-size: 30px;
+        /* Slightly smaller for tablet */
+        line-height: 50px;
+        /* Better readability */
+        max-width: 90%;
+        /* Keep text narrower */
+        margin: 0 auto;
+        /* Center paragraph block */
+    }
+
+    #Meet-The-Team h2 {
+        font-size: 60px;
+        margin-top: 30px;
+    }
+
+    .team-Member img {
+        border-radius: 90%;
+        width: 200px;
+        height: 200px;
+        /* border: 3px solid; */
+    }
+
+    .text-info p {
+        font-size: 40px;
+    }
+
+    #ftr1 p {
+        font-size: 30px;
+    }
+
+    #ftr2 p,
+    a {
+        font-size: 20px;
+    }
+}
+
+@media only screen and (min-width:1200px) {
+     #cta-button-hero{
+    display: none;
+    }
+    #cta-button-header{
+    display: block;
+    }
+     #logo {
+        display: flex;
+        align-items: center;
+        gap: 10px; /* spacing between logo and button */
+    }
+    #logo img {
+        width: 150px; /* adjust as per your logo size */
+    }
+     .navbar nav ul li a {
+        text-decoration: none;
+        color: black;
+        font-size: 30px;
+    }
+    
+    .navbar i.fas.fa-bars {
+        font-size: 50px;
+    }
+
+    #herosection {
+        background-image: url("https://static.wixstatic.com/media/8c459b_aa5659b5eac147c995668664d62b47d8~mv2.png/v1/fill/w_1901,h_978,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/8c459b_aa5659b5eac147c995668664d62b47d8~mv2.png");
+        height: 800px;
+    }
+
+    #title h1 {
+        margin-top: 8%;
+        left: 40%;
+        font-size: 95px;
+    }
+
+    #title2 p {
+        font-size: 50px;
+        left: 25%;
+    }
+
+    #Luciano-Pavarotti {
+        display: flex;
+        align-items: center;
+        /* vertically align text with image */
+        flex-direction: row-reverse;
+        /* flips order */
+        justify-content: center;
+        gap: 40px;
+        /* space between image and text */
+        padding-top: 60px;
+        padding-bottom: 60px;
+        width: 100%;
+
+    }
+
+    .img1,
+    .content1 {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        /* center content inside each column */
+        align-items: center;
+    }
+
+    .img1 img {
+        width: 80%;
+        margin-left: 10px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .content1 h2,
+    .content1 p,
+    .content3 h2,
+    .content3 p {
+        text-align: center;
+        font-size: 20px;
+    }
+
+    .content1,
+    .content3 {
+        flex-direction: column;
+        /* stack h2 and p vertically */
+        justify-content: center;
+        /* vertical center */
+        text-align: center;
+        /* center text */
+    }
+
+    #sections-wrapper {
+        display: flex;
+        flex-direction: column-reverse;
+        /* reverses the order of the two sections */
+    }
+
+    #About-Us {
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+    }
+
+    .img2 {
+        display: block;
+        /* unhide the image container */
+    }
+
+    .img2,
+    .content2 {
+        flex: 1;
+        /* each takes 50% width */
+    }
+
+    .img2 img {
+        width: 100%;
+        /* fill image column */
+        display: block;
+    }
+
+    .content2 h2,
+    .content2 p {
+        font-size: 20px;
+        line-height: 35px;
+    }
+
+    #Our-ingredients {
+        display: flex;
+        align-items: center;
+        /* vertically align text with image */
+        flex-direction: row-reverse;
+        justify-content: center;
+
+    }
+
+    .content3,
+    .img3 {
+        flex: 1;
+        /* each takes 50% of the space */
+    }
+
+    .img3 img {
+        width: 100%;
+        /* fill the column */
+
+    }
+
+    #Luciano-Pavarotti,
+    #About-Us,
+    #Our-ingredients {
+        margin: 0;
+        /* no outside space */
+        padding-top: 0;
+        /* no top inner space */
+        padding-bottom: 0;
+        /* no bottom inner space */
+    }
+
+    #Members {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .team-Member {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .text-info p {
+        font-size: 18px;
+    }
+
+    #ftr1 {
+        margin-top: 5px;
+    }
+
+    #ftr1 p,
+    #ftr2 p {
+        text-align: center;
+        font-size: 18px;
+    }
+
+}

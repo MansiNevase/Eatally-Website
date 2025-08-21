@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eatally</title>
+  <link rel="icon"
+    href="https://static.wixstatic.com/media/8c459b_ed523e93126143f1b656ab91ef10fb20~mv2.png/v1/crop/x_58,y_309,w_1001,h_442/fill/w_728,h_318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%C2%AE.pngg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      font-size: 30px;
+    }
+    h6 {
+      font-size: 15px;   
+       margin-bottom: 30px; 
+    }
+    .login{
+      display: inline-block;
+      padding: 12px 20px;
+      border: 1px solid;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 18px;
+      margin: 15px 0;
+      min-width: 220px;
+      text-align: center;
+    }
+    .google a i {
+      margin-right: 8px;
+      color: blue; 
+    }
+     .google a i {
+     color: blue; 
+    }
+    .facebook a{
+      background-color: blue;
+      color: white;
+    }
+    .facebook a i{
+      margin-right: 8px;
+    }
+    .or{
+      font-size: 30px;
+    }
+    .email-form input {
+      padding: 10px;
+      width: 220px;
+      margin: 8px 0;
+      border: 1px solid black;
+      border-radius: 5px;
+    }
+    .email-form button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      background: wheat;
+      color: white;
+      font-size: 18px;
+      min-width: 200px;
+    }
+  </style>
+</head>
+<body>
+  <section id="login-page">
+    <h1>Log In</h1>
+    <h6>New to this site? <a href="#">Sign Up</a></h6>
+
+    <div class="google">
+      <a class="login" href="https://accounts.google.com/o/oauth2/auth/oauthchooseaccount?client_id=353985333474-88ga5vak3e1r9jr9pnh4amaj7fa39far.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fusers.wix.com%2Fiam%2Fgoogle-idp%2Fv1%2Fsso%2Fredirect&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&state=%7B%22redirectTo%22%3A%22https%3A%2F%2Fwww.shopeatally.com%2F_api%2Fiam%2Fauthentication%2Fv1%2Fsso%2Fcallback%2FSITE%2Ff23d501d-6194-4a5d-92b6-ea9edf1d2a8c%2F0e6a50f5-b523-4e29-990d-f37fa2ffdd69%22%2C%22forwardedState%22%3A%22%7B%5C%22tenantInfo%5C%22%3A%7B%5C%22tenantId%5C%22%3A%5C%22f23d501d-6194-4a5d-92b6-ea9edf1d2a8c%5C%22%2C%5C%22tenantType%5C%22%3A%5C%22SITE%5C%22%7D%2C%5C%22customPayload%5C%22%3A%7B%5C%22sessionId%5C%22%3A%5C%22a1b6b77b-f489-492a-8943-8fa0eb424808%5C%22%2C%5C%22encryptionKey%5C%22%3A%5C%22jC5NArXMC14VQ89JlkQN8bHibGc0gSpKmTuyjNxegoI%3D%5C%22%7D%7D%22%7D&service=lso&">
+        <i class="fab fa-google"></i> Log in with Google
+      </a>
+    </div>
+
+    <div class="facebook">
+      <a class="login" href="https://www.facebook.com/login.php?skip_api_login=1&api_key=309042052760104&kid_directed_site=0&app_id=309042052760104&signed_next=1&next=https%3A%2F%2Fwww.facebook.com%2Fv15.0%2Fdialog%2Foauth%3Fclient_id%3D309042052760104%26redirect_uri%3Dhttps%253A%252F%252Fusers.wix.com%252Fiam%252Ffacebook-idp">
+        <i class="fab fa-facebook"></i> login with facebook
+      </a>
+    </div>
+
+    <div class="or">or</div>
+    
+    <div class="email-form">
+    <input type="email" placeholder="Enter your email" required><br><br>
+    <input type="password" placeholder="Enter your password" required><br><br>
+    <button type="submit" class="login">Log in</button>
+  </form>
+</div>
+
+  </section>
+</body>
+</html>
